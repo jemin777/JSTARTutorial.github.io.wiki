@@ -18,4 +18,4 @@ Definition
 
 Kindly  see   the  Given below   url  for   more  details   about  JSTAR Tutorial....
 
-url: https://jemin777.github.io/JSTARTutorial.github.io/
+url: https://jemin777.github.io/JSTARTutorial.github.io/HOME
