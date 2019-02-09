@@ -15,6 +15,8 @@ Definition
  JSTAR(J*) is a Programming Language which is focused on Remote webapplication in the areas of webdesign, websites construction,Good Security towards Webpage ,and which is invented in java and C#.
  JSTAR(J*) is used in Remotewebapplication webdesign invented by wilmix jemin j in java and C#.
 
+ But  jstar-remotewebapplication   server   is  invented  in   Dotweb3.0  programming language  not  in  java  and  C#.
+
 
 Kindly  see   the  Given below   url  for   more  details   about  JSTAR Tutorial....
 
